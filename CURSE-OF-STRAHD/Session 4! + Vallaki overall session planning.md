@@ -7,6 +7,9 @@ Notes:
 - If the players seem intrigued about the Baron, Fiona will send [[Ernst Larnak]] to politely invite them to dinner. Assistance in a matter of great importance, that deals with the burgomaster.
 - If people wanna know about big magic, they will be told about the mad mage but say that he was sent into a madness that needs repairing before he'll be of any use
 
+#### Start of Session 5 Notes:
+- Try and get Strahd to pull up to formally introduce himself to the party and try to seduce Ireena if it makes sense 
+	- Or he can just introduce to the party and say some shit like "my d"
 #### Gates:
 - Two guards "Who goes there"
 	- Business in town and their opinion of strahd
