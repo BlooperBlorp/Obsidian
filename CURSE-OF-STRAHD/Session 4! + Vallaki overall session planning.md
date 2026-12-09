@@ -9,7 +9,11 @@ Notes:
 
 #### Start of Session 5 Notes:
 - Try and get Strahd to pull up to formally introduce himself to the party and try to seduce Ireena if it makes sense 
-	- Or he can just introduce to the party and say some shit like "my d"
+	- Or he can just introduce to the party and say some shit like "my darling awaits me..."
+	- Strahd could be holding a wine glass, super chill, and he could just appear behind the party 
+- Remember you can have [[Lady Fiona Watcher]] send [[Ernst Larnak]] after the party
+	- Perception 18 if he is just spying 
+	- Or he can approach them to invite them to dinner at her place 
 #### Gates:
 - Two guards "Who goes there"
 	- Business in town and their opinion of strahd
